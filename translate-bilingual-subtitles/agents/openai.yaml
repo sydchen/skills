@@ -1,0 +1,4 @@
+interface:
+  display_name: "Translate Bilingual Subtitles"
+  short_description: "Create Traditional Chinese-English SRT subtitles"
+  default_prompt: "Use $translate-bilingual-subtitles to convert an English .srt file into a bilingual Traditional Chinese-English subtitle file."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "English Vocabulary"
+  short_description: "Extract useful English vocabulary to TSV."
+  default_prompt: "Analyze this English transcript and create output.tsv with useful vocabulary."
