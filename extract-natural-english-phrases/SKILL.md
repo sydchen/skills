@@ -44,6 +44,7 @@ Prioritize:
 - sentence frames that learners can adapt
 - natural collocations with clear spoken feel
 - emotional, social, persuasive, motivational, or professional phrasing
+- varied everyday contexts such as family, friends, errands, travel, food, hobbies, health, texting, social media, dating, fitness, money, daily complaining, and casual plans
 - expressions common in podcasts, interviews, YouTube, TED-style talks, meetings, remote work, software engineering, AI tools, startups, productivity, texting, burnout, fitness, relationships, and casual complaints
 - expressions useful in software engineer interviews, including behavioral interviews, system design discussions, coding interviews, project deep-dives, and recruiter screens
 
@@ -92,6 +93,8 @@ Examples must sound like real people talking. Prefer contemporary contexts such 
 - productivity
 - texting
 - everyday complaints
+
+Keep office, meeting, client, project, deadline, launch, vendor, team, coding interview, and system design examples to a minority of the output unless the transcript itself is mostly about work or interviewing.
 
 Avoid textbook-like examples, stiff grammar demonstrations, and unnatural over-explanation.
 
