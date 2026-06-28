@@ -1,6 +1,6 @@
 ---
 name: extract-english-vocabulary
-description: Extract practical, useful English vocabulary from English transcripts, speeches, podcasts, interviews, YouTube videos, TED-style talks, articles, or similar source text. Use when the user asks to analyze English source material for worth-learning words, vocabulary mining, useful words, native-feeling word usage, collocations, or to create output.tsv with word/chinese/example fields.
+description: Extract practical, useful English vocabulary from English transcripts, speeches, podcasts, interviews, YouTube videos, TED-style talks, articles, or similar source text. Use when the user asks to analyze English source material for worth-learning words, vocabulary mining, useful words, native-feeling word usage, collocations, or to create an input-named `_words.tsv` with word/chinese/example fields.
 ---
 
 # Extract English Vocabulary
@@ -15,7 +15,11 @@ Always write explanations and translations in Traditional Chinese.
 
 ## Output Contract
 
-Create or update `output.tsv` in the current working directory unless the user specifies another path.
+Create or update a TSV file in the current working directory unless the user specifies another path.
+
+When the source is a file path, name the output after the input file by replacing the final extension with `_words.tsv`. For example, `lesson.srt` becomes `lesson_words.tsv`, and `article.txt` becomes `article_words.tsv`.
+
+When the source is pasted text with no input filename, use `output.tsv` unless the user specifies another output path.
 
 Use exactly these four TSV columns:
 
@@ -135,7 +139,7 @@ If source text is provided directly in the prompt, use it as the source.
 
 If a file path is provided, read it and extract vocabulary from its content. For `.srt` input, ignore subtitle indexes and timestamp lines.
 
-When writing `output.tsv`, preserve valid TSV:
+When writing the TSV file, preserve valid TSV:
 
 - escape or replace internal tab characters in field values
 - keep each item on one line

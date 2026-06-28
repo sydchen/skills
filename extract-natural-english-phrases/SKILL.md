@@ -1,6 +1,6 @@
 ---
 name: extract-natural-english-phrases
-description: Extract practical, natural, native-sounding English phrases and reusable spoken expressions from English transcripts, speeches, podcasts, interviews, YouTube videos, TED-style talks, or similar source text. Use when the user asks to analyze an English transcript for useful phrases, native speaker feel, spoken English expressions, phrase mining, English learning TSV output, or to create output.tsv with phrase/chinese/example fields.
+description: Extract practical, natural, native-sounding English phrases and reusable spoken expressions from English transcripts, speeches, podcasts, interviews, YouTube videos, TED-style talks, or similar source text. Use when the user asks to analyze an English transcript for useful phrases, native speaker feel, spoken English expressions, phrase mining, English learning TSV output, or to create an input-named `_phrases.tsv` with phrase/chinese/example fields.
 ---
 
 # Extract Natural English Phrases
@@ -13,7 +13,11 @@ Always write explanations and translations in Traditional Chinese.
 
 ## Output Contract
 
-Create or update `output.tsv` in the current working directory unless the user specifies another path.
+Create or update a TSV file in the current working directory unless the user specifies another path.
+
+When the source is a file path, name the output after the input file by replacing the final extension with `_phrases.tsv`. For example, `lesson.srt` becomes `lesson_phrases.tsv`, and `podcast-transcript.txt` becomes `podcast-transcript_phrases.tsv`.
+
+When the source is pasted text with no input filename, use `output.tsv` unless the user specifies another output path.
 
 Use exactly these four TSV columns:
 
@@ -110,7 +114,7 @@ If transcript text is provided directly in the prompt, use it as the source.
 
 If a transcript file path is provided, read it and extract phrases from its content. For `.srt` input, ignore subtitle indexes and timestamp lines.
 
-When writing `output.tsv`, preserve valid TSV:
+When writing the TSV file, preserve valid TSV:
 
 - escape or replace internal tab characters in field values
 - keep each phrase on one line

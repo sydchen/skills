@@ -1,4 +1,4 @@
 interface:
   display_name: "Natural English Phrases"
   short_description: "Extract natural English phrases to TSV."
-  default_prompt: "Analyze this English transcript and create output.tsv with useful natural phrases."
+  default_prompt: "Analyze this English transcript and create an input-named _phrases.tsv with useful natural phrases."
