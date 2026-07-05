@@ -1,0 +1,4 @@
+interface:
+  display_name: "Japanese Vocabulary"
+  short_description: "Extract useful Japanese vocabulary to TSV."
+  default_prompt: "Use $extract-japanese-vocabulary to analyze this Japanese transcript and create an input-named _words.tsv with useful vocabulary."
